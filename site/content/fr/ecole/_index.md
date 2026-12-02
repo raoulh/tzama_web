@@ -203,10 +203,10 @@ sections:
     videos:
       - id: dTNfExfA7jk
         title: 'Initiative : Tzama, une alternative éducative'
-      - id: JeH6-Y7yqqc
-        title: "Webinaire « Enseigner autrement : l'école dehors, apprendre avec la nature »"
-      - id: c8mdWI6PZeQ
-        title: 'Webinaire Enseigner autrement : le potager à l’école – Cultiver pour mieux apprendre'
+      - id: 6tJx1Z8EJnM
+        title: L'école dehors, apprendre avec la nature
+      - id: NZRuPOocmec
+        title: Un potager à l’école, apprendre avec la nature
       - id: MMGbLK76J7o
         title: 'Compétences psychosociales à l’école : apprendre à vivre et grandir ensemble'
   - type: schedule
