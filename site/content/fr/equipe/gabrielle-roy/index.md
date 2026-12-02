@@ -1,9 +1,9 @@
 ---
-title: "Gabrielle Roy"
-name: "Gabrielle Roy"
-role: "Enseignante nature 3-9 ans"
+name: Gabrielle Roy
+role: Enseignante
 group: equipe
 order: 5
 photo: photo.jpg
-photo_alt: "Portrait de Gabrielle Roy"
+photo_alt: Portrait de Gabrielle Roy
+title: Gabrielle Roy
 ---
