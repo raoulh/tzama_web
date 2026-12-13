@@ -54,7 +54,7 @@ L'insertion d'images dans le texte est désactivée : une image passe toujours p
 - **Ancre d'une section** : le champ « Ancre » est la cible du menu et des liens internes. Ne pas la changer sur une section existante ; `validate.html` refuse deux sections de même ancre dans une page.
 - **Texte provisoire** : l'encadré n'apparaît qu'en prévisualisation et sur v2, jamais sur le site définitif.
 - **Accueil** : chaque bloc du gabarit a ses champs dans `config.yml` ; un nouveau bloc s'y déclare en même temps que son gabarit et sa règle dans `validate.html`. Ses images vont dans `site/assets/img/accueil/` ou dans la médiathèque.
-- **Réglages** : coordonnées, tarifs (remise fratrie unique, dès le deuxième enfant) et bandeau, dans `site/data/settings.yaml`.
+- **Réglages** : coordonnées, tarifs (remise fratrie unique, dès le deuxième enfant) phrase du pied de page et bandeau, dans `site/data/settings.yaml`.
 
 ## Documents PDF
 

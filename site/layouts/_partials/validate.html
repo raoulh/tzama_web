@@ -48,6 +48,7 @@
   {{- if not (in (slice "int" "int64" "uint64") (printf "%T" $v)) }}{{ $errs = $errs | append (merge $se (dict "msg" (printf "« %s » est vide ou n'est pas un nombre entier (pricing.%s)" (index $sl .) .) "fix" $fixInt)) }}{{ end -}}
 {{- end -}}
 {{- if not (and $p.club_nature.year $p.club_nature.card_10) }}{{ $errs = $errs | append (merge $se (dict "msg" "« Tarifs, Club nature » est incomplet : année ou carte de 10 séances vide (pricing.club_nature.year ou card_10)" "fix" $fill)) }}{{ end -}}
+{{- if not (index ($s.footer_text | default dict) site.Language.Lang) }}{{ $errs = $errs | append (merge $se (dict "msg" (printf "« Texte du pied de page » est vide (footer_text.%s)" site.Language.Lang) "fix" "Écrivez la phrase du pied de page dans Réglages du site.")) }}{{ end -}}
 {{- with $s.banner -}}
   {{- if and .enabled (not (index (.text | default dict) site.Language.Lang)) }}{{ $errs = $errs | append (merge $se (dict "msg" (printf "le bandeau d'annonce est activé mais son texte est vide (banner.text.%s)" site.Language.Lang) "fix" "Écrivez le texte du bandeau, ou décochez « Afficher le bandeau »." )) }}{{ end -}}
 {{- end -}}

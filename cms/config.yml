@@ -1411,6 +1411,15 @@ collections:
                   - { name: year, label: Année (€), widget: number, value_type: int, min: 0 }
                   - { name: card_10, label: Carte de 10 séances (€), widget: number, value_type: int, min: 0 }
               - { name: stage_week, label: Semaine de stage (€), widget: number, value_type: int, min: 0 }
+          - name: footer_text
+            label: Texte du pied de page
+            widget: object
+            comment: "Phrase du pied de page, une entrée par langue de hugo.yaml."
+            fields:
+              - name: fr
+                label: Texte en français
+                widget: text
+                hint: Affiché en bas de chaque page. Gras (**texte**) et liens ([texte](/adresse/)) possibles.
           # Un sous-champ par langue de hugo.yaml : le fichier de réglages est commun aux langues.
           - name: banner
             label: Bandeau d'annonce
