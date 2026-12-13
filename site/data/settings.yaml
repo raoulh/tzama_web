@@ -44,6 +44,10 @@ legal:
     address: ""
     email: ""
 
+# Phrase du pied de page, une entrée par langue de hugo.yaml.
+footer_text:
+  fr: "École privée, laïque et associative, immatriculée auprès de l'Inspection académique. Label Eco‑École niveau OR 2026."
+
 # Une entrée par langue déclarée dans hugo.yaml ; bandeau masqué si enabled est faux.
 banner:
   enabled: false
