@@ -98,6 +98,9 @@ day:
     - icon: d-soleil
       title: Le temps de midi
       text: Chacun déjeune à la maison, à la cantine du périscolaire ou à l'école avec sa lunchbox.
+      photo: /img/accueil/sous-les-marronniers.webp
+      photo_alt: Midi sous les marronniers.
+      photo_caption: Midi sous les marronniers.
 gallery:
   title: Tzama en images
   items:
