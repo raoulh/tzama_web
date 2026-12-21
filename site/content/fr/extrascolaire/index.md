@@ -20,7 +20,7 @@ sections:
     title: Club nature
     id: club-nature
     body: |-
-      Le club nature a lieu tous les mercredis matin de l'année scolaire, de 9 h à 12 h. Il accueille les enfants de 3 à 7 ans, en plein air, par groupe de 15 au plus. Il est animé par Gabrielle, l'éducatrice nature de l'école.
+      Le club nature a lieu tous les mercredis matin de l'année scolaire, de 9 h à 12 h. Il accueille les enfants de 3 à 7 ans, en plein air, par groupe de 15 au plus. Il est animé par Gabrielle, l'enseignante nature de l'école.
 
       Prévoyez des bottes et des vêtements qui peuvent se salir.
 
@@ -32,7 +32,7 @@ sections:
     body: |-
       Pendant les vacances de la Toussaint, d'avril et d'été, nous proposons des stages de cinq matinées, du lundi au vendredi de 9 h à 12 h. Ils sont ouverts aux enfants de 3 à 10 ans.
 
-      Les enfants passent toute la matinée dehors : en forêt, au jardin pédagogique de l'Archipel de Kembs ou aux abords des mares pédagogiques. Gabrielle les encadre avec nos assistants d'éducation, des volontaires européens.
+      Les enfants passent toute la matinée dehors : en forêt, au jardin pédagogique de l'Archipel de Kembs ou aux abords des mares pédagogiques. Gabrielle, enseignante nature, les encadre avec Cynthia, éducatrice au sein de l'école.
 
       Pour toute question sur le club ou les stages, écrivez à [animation.tzama@gmail.com](mailto:animation.tzama@gmail.com).
 ---
