@@ -1,6 +1,6 @@
 ---
 title: Extrascolaire
-description: Périscolaire du midi et du soir à Kembs, club nature du mercredi matin et stages nature pendant les vacances, pour les enfants de 3 à 10 ans.
+description: Périscolaire à Kembs, club nature du mercredi matin et stages nature pendant les vacances, pour les enfants de 3 à 10 ans.
 sections:
   - type: text
     title: Accueil périscolaire
