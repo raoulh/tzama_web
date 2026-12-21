@@ -1,6 +1,6 @@
 ---
 name: Épicerie de l'Archipel
-category: associatif
+category: territoire
 order: 2
 website: https://www.gaspr.eu/
 logo: nouveau-logo-gaspr.webp
