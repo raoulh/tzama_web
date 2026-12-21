@@ -1,9 +1,11 @@
 ---
-title: "Archipel de Kembs"
-name: "Archipel de Kembs"
+name: Archipel de Kembs
 category: territoire
 order: 1
-website: "https://archipeldekembs.eu/"
+website: https://archipeldekembs.eu/
 logo: logo.png
-logo_alt: "Logo de l'Archipel de Kembs"
+logo_alt: Logo de l'Archipel de Kembs
+title: Archipel de Kembs
 ---
+
+Tiers lieu engagé dans la transition écologique
