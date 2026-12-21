@@ -16,7 +16,6 @@ Caddy ne lui transmet que `/hooks/deploy`, `/auth`, `/callback`, `/healthz` sur 
   prod -> releases/<sha>          lien relatif, basculé atomiquement (rename)
   previews/pr-<N>/                une preview par PR
   previews/index.html             liste des previews (noindex), régénérée à chaque changement
-  mockups/                        maquettes, non gérées par deployd
 /state/                           (/srv/tzama/state sur l'hôte)
   releases.json  previews.json    historique des déploiements
   deployd.tag                     tag d'image demandé par la CI (lu par l'unité systemd)

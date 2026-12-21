@@ -5,7 +5,7 @@ Une VM Debian derrière un HAProxy qui termine le TLS. Sur la VM, Docker compose
 | Domaine | Contenu |
 |---|---|
 | `tzama.fr` | site de prod (`sites/prod`) ; `www.tzama.fr` et `v2.tzama.fr` y redirigent en 301 |
-| `test.tzama.fr` | une preview par PR : `/pr-<N>/` (`sites/previews/pr-<N>`) ; maquettes sous `/maquettes/` |
+| `test.tzama.fr` | une preview par PR : `/pr-<N>/` (`sites/previews/pr-<N>`) |
 | `deploy.tzama.fr` | [deployd](deployd/README.md) : webhook de la CI, connexion du CMS ; le reste répond 404 |
 
 Sur chaque site : `/u/*` relaie Umami Cloud ; `/api/*` va à deployd (formulaire de contact). Tout est en `noindex` hors `tzama.fr`.
@@ -25,7 +25,7 @@ tar czf - -C deploy . | ssh root@<vm> 'rm -rf /root/tzama-deploy && mkdir /root/
 ```
 /srv/tzama/
   compose.yml  Caddyfile  .env  deployd.env
-  sites/releases/  sites/prod -> releases/<sha>  sites/previews/  sites/mockups/
+  sites/releases/  sites/prod -> releases/<sha>  sites/previews/
                                                  (écrits par deployd, servis en lecture seule par Caddy)
   state/                                         (état de deployd)
 /usr/local/sbin/tzama-deployd-update.sh          (mise à jour de l'image de deployd)

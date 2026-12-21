@@ -27,7 +27,6 @@ install -d -m 0755 "$DIR"
 install -d -m 0755 -o tzama -g tzama "$DIR/sites" "$DIR/sites/releases" "$DIR/sites/previews" "$DIR/state"
 # Après le premier déploiement, prod est un lien vers une release : ne pas le remplacer.
 [ -e "$DIR/sites/prod" ] || [ -L "$DIR/sites/prod" ] || install -d -m 0755 -o tzama -g tzama "$DIR/sites/prod"
-install -d -m 0755 "$DIR/sites/mockups"
 [ -e "$DIR/sites/previews/index.html" ] || install -m 0644 -o tzama -g tzama "$SRC/www/previews-index.html" "$DIR/sites/previews/index.html"
 
 install -m 0644 "$SRC/Caddyfile" "$DIR/Caddyfile"

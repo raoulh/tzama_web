@@ -99,13 +99,13 @@ http://www.tzama.fr {
 	redir https://tzama.fr{uri} permanent
 }
 
-# Ancienne adresse de préproduction : les liens partagés aboutissent sur tzama.fr ; les maquettes
-# ne vivent plus que sur test.tzama.fr.
+# Ancienne adresse de préproduction : les liens partagés aboutissent sur tzama.fr. Les maquettes
+# (/home/, /maquettes/) n'existent plus : leurs anciens liens mènent à l'accueil.
 http://v2.tzama.fr {
 	import security
 	import noindex
-	redir /home/* https://test.tzama.fr/maquettes{uri} permanent
-	redir /maquettes/* https://test.tzama.fr{uri} permanent
+	@maquettes path /home/* /maquettes/*
+	redir @maquettes https://tzama.fr/ permanent
 	redir https://tzama.fr{uri} permanent
 }
 
@@ -114,11 +114,6 @@ http://test.tzama.fr {
 	import noindex
 	import umami
 	import api
-	handle /maquettes/* {
-		uri strip_prefix /maquettes
-		root * /srv/sites/mockups
-		import static
-	}
 	handle {
 		root * /srv/sites/previews
 		import static
