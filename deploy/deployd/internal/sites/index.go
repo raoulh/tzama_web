@@ -26,8 +26,7 @@ var indexTmpl = template.Must(template.New("index").Parse(`<!DOCTYPE html>
 {{range .Previews}}<li><a href="pr-{{.PR}}/">PR n° {{.PR}}</a> · <code>{{.Short}}</code> · {{.Date}}</li>
 {{end}}</ul>
 {{else}}<p>Aucune prévisualisation active.</p>
-{{end}}<p><a href="maquettes/home/">Maquettes</a></p>
-<p><small>Page générée automatiquement le {{.Updated}}.</small></p>
+{{end}}<p><small>Page générée automatiquement le {{.Updated}}.</small></p>
 </body>
 </html>
 `))

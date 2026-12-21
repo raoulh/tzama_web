@@ -259,11 +259,14 @@ func TestPreviewLifecycle(t *testing.T) {
 		t.Fatalf("preview %q", got)
 	}
 	html := readFile(t, index)
-	for _, want := range []string{`href="pr-12/"`, `href="pr-7/"`, "aaaaaaa", "bbbbbbb", `href="maquettes/home/"`,
+	for _, want := range []string{`href="pr-12/"`, `href="pr-7/"`, "aaaaaaa", "bbbbbbb",
 		`<meta name="robots" content="noindex">`, `lang="fr"`} {
 		if !strings.Contains(html, want) {
 			t.Errorf("index sans %q", want)
 		}
+	}
+	if strings.Contains(html, "maquettes") {
+		t.Error("index avec un lien vers les maquettes, retirées")
 	}
 	if strings.Index(html, "pr-12/") > strings.Index(html, "pr-7/") {
 		t.Error("index non trié de la PR la plus récente à la plus ancienne")
