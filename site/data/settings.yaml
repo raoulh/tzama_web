@@ -1,53 +1,47 @@
 # Coordonnées et liens communs à toutes les langues : seule source pour les gabarits.
 name: Association Tzama
+email: contact.tzama@gmail.com
+opening_date: 2020-09-01
 address:
   street: 10a Allée des Marronniers
-  postalCode: "68680"
+  postalCode: '68680'
   city: Kembs
-email: contact.tzama@gmail.com
-# Vide : le téléphone n'est affiché nulle part.
-phone: ""
-# Sert au calcul des années d'existence (section « figures »).
-opening_date: 2020-09-01
 social:
-  - { id: facebook, url: "https://www.facebook.com/growtogetherTZAMA/" }
-  - { id: instagram, url: "https://www.instagram.com/ecole_tzama" }
-  - { id: youtube, url: "https://www.youtube.com/@associationtzama4492" }
-
-# Montants en euros, sans symbole : les gabarits mettent en forme.
-pricing:
-  school_year: 5700
-  monthly: { count: 12, amount: 475 }
-  # Remise sur la scolarité du deuxième et du troisième enfant inscrits.
-  sibling_discount: { second: 20, third: 30 }
-  # Restituée au départ de l'élève.
-  deposit: 950
-  # Facturés en septembre, par enfant.
-  september_fees: { membership: 10, supplies: 45, snack: 75 }
-  # Surveillance du repas tiré du sac, par an et par enfant.
-  lunch_supervision: 440
-  club_nature: { year: 360, card_10: 150 }
-  stage_week: 130
-
+  - id: facebook
+    url: https://www.facebook.com/growtogetherTZAMA/
+  - id: instagram
+    url: https://www.instagram.com/ecole_tzama
+  - id: youtube
+    url: https://www.youtube.com/@associationtzama4492
 donation_url: https://www.helloasso.com/associations/association-tzama/formulaires/5
-
 # Mentions légales : un champ vide n'est pas affiché.
 legal:
   status: association à but non lucratif
-  # Numéros d'inscription (registre des associations ou RNA) et SIRET, s'ils existent.
-  registration: ""
-  siret: ""
   director: Cédric Leroy, président de l'association
   host:
     text: Le site est hébergé par l'Association Tzama, sur un serveur situé en France mis à disposition par un bénévole.
-    # Vides : l'adresse du siège et l'e-mail de l'association.
-    address: ""
-    email: ""
-
+# Montants en euros, sans symbole : les gabarits mettent en forme.
+pricing:
+  school_year: 5700
+  monthly:
+    count: 12
+    amount: 475
+  sibling_discount:
+    second: 20
+    third: 30
+  deposit: 950
+  september_fees:
+    membership: 10
+    supplies: 45
+    snack: 75
+  lunch_supervision: 440
+  club_nature:
+    year: 360
+    card_10: 150
+  stage_week: 130
 # Phrase du pied de page, une entrée par langue de hugo.yaml.
 footer_text:
-  fr: "École privée, laïque et associative, immatriculée auprès de l'Inspection académique. Label Eco‑École niveau OR 2026."
-
+  fr: École privée, laïque et indépendante, associative, immatriculée auprès de l'Inspection académique. Label Eco‑École niveau OR 2026.
 # Une entrée par langue déclarée dans hugo.yaml ; bandeau masqué si enabled est faux.
 banner:
   enabled: false
