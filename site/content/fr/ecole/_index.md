@@ -348,7 +348,7 @@ sections:
   - type: text
     title: Les locaux
     id: locaux
-    body: Les classes ont lieu dans des yourtes, à Kembs, sur un terrain loué à la mairie. Autour, les enfants ont accès au jardin pédagogique de l'Archipel de Kembs et à la forêt.
+    body: Les classes ont lieu dans des yourtes de **La Yourte Française**, à Kembs, sur un terrain loué à la mairie et partagé avec le périscolaire ALSH 1, 2, 3, Soleil. Autour, les enfants ont accès au jardin pédagogique de l'Archipel de Kembs et à la forêt.
     photo: locaux.jpg
     photo_alt: Les enfants assis en cercle sur l'herbe, devant les yourtes de l'école.
 ---
