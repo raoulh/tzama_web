@@ -216,8 +216,8 @@ sections:
       À Tzama, les journées s'organisent autour d'un équilibre entre les temps d'apprentissage en intérieur et en extérieur. Chaque classe bénéficie d'un rythme qui lui est propre, alternant les activités dans la yourte, les explorations en forêt, les apprentissages au jardin pédagogique et les temps de vie collective.
 
       L'alternance entre ces différents environnements permet de varier les expériences, de répondre aux besoins des enfants et de proposer des situations d'apprentissage riches et concrètes. Les temps en extérieur sont de véritables temps de classe, au même titre que ceux vécus en intérieur.
-    photo: sous-les-marronniers.webp
-    photo_alt: Les enfants prennent le repas de midi sous les marronniers.
+    photo: semaine.jpg
+    photo_alt: Rassemblement devant les yourtes.
     parts:
       - title: 'Le matin : accueillir et apprendre'
         body: |-
