@@ -77,19 +77,13 @@
 	redir @wp_docs /inscription/#documents permanent
 }
 
-http://v2.tzama.fr {
+# Domaine principal. Le CMS reste hors index (/cms/ n'a rien à faire dans les résultats).
+http://tzama.fr {
 	import security
-	import noindex
 	import umami
 	import api
 	import wp_redirects
-	# Maquettes aussi servies ici tant que test.tzama.fr n'est pas joignable ; l'ancienne adresse /home/ y mène.
-	redir /home/* /maquettes{uri} permanent
-	handle /maquettes/* {
-		uri strip_prefix /maquettes
-		root * /srv/sites/mockups
-		import static
-	}
+	header /cms/* X-Robots-Tag "noindex, nofollow"
 	handle {
 		root * /srv/sites/prod
 		import static
@@ -99,6 +93,20 @@ http://v2.tzama.fr {
 		rewrite * /404.html
 		file_server
 	}
+}
+
+http://www.tzama.fr {
+	redir https://tzama.fr{uri} permanent
+}
+
+# Ancienne adresse de préproduction : les liens partagés aboutissent sur tzama.fr ; les maquettes
+# ne vivent plus que sur test.tzama.fr.
+http://v2.tzama.fr {
+	import security
+	import noindex
+	redir /home/* https://test.tzama.fr/maquettes{uri} permanent
+	redir /maquettes/* https://test.tzama.fr{uri} permanent
+	redir https://tzama.fr{uri} permanent
 }
 
 http://test.tzama.fr {
@@ -144,16 +152,6 @@ http://deploy.tzama.fr {
 	handle {
 		respond 404
 	}
-}
-
-# Bascule (domaine principal) : pas encore servi ici.
-http://www.tzama.fr {
-	redir https://tzama.fr{uri} permanent
-}
-
-# À la bascule : importer aussi wp_redirects ici.
-http://tzama.fr {
-	respond 404
 }
 
 :80 {

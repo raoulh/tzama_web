@@ -1,5 +1,5 @@
 # Surcharger en CLI pour les previews : hugo --baseURL https://test.tzama.fr/pr-<N>/
-baseURL: https://v2.tzama.fr/
+baseURL: https://tzama.fr/
 title: Tzama
 
 defaultContentLanguage: fr
@@ -63,8 +63,6 @@ languages:
         - { name: Confidentialité, pageRef: /confidentialite, weight: 4 }
 
 params:
-  # À retirer à la bascule, en même temps que baseURL (ici et dans la CI) passe à https://tzama.fr/.
-  noindex: true
   # Seul domaine indexable : tout build vers un autre domaine (aperçus de PR, v2) reste en noindex.
   prodHost: tzama.fr
   # Image de partage (Open Graph) des pages qui n'en ont pas, recadrée en 1200×630.

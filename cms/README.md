@@ -4,9 +4,9 @@ Interface d'édition du contenu ([Sveltia CMS](https://sveltiacms.app/)) : `inde
 
 ## Publication sur /cms/
 
-`site/hugo.yaml` monte ce dossier dans `static/cms` (`module.mounts`) : Hugo le copie tel quel, sans ce README, dans `public/cms/`. Le CMS est donc servi sur `https://v2.tzama.fr/cms/` et sur chaque preview (`https://test.tzama.fr/pr-<N>/cms/`). Toute modification de `cms/` déclenche le build et la preview du site (filtre de `.github/workflows/site.yml`).
+`site/hugo.yaml` monte ce dossier dans `static/cms` (`module.mounts`) : Hugo le copie tel quel, sans ce README, dans `public/cms/`. Le CMS est donc servi sur `https://tzama.fr/cms/` et sur chaque preview (`https://test.tzama.fr/pr-<N>/cms/`). Toute modification de `cms/` déclenche le build et la preview du site (filtre de `.github/workflows/site.yml`).
 
-Le CMS est exclu des moteurs de recherche par la balise `robots` de `index.html` et par le `Disallow` de `robots.txt` (`site/layouts/robots.txt`). Caddy ajoute en plus `X-Robots-Tag` sur v2 et test tant que le site n'est pas sur tzama.fr.
+Le CMS est exclu des moteurs de recherche par la balise `robots` de `index.html` et par le `Disallow` de `robots.txt` (`site/layouts/robots.txt`). Caddy ajoute en plus `X-Robots-Tag` sur `/cms/` de tzama.fr et sur tout test.tzama.fr.
 
 ## Version et chargement
 
