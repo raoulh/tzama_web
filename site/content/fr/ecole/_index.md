@@ -1,6 +1,6 @@
 ---
 title: L'école
-description: "Une école primaire associative, à Kembs, pour les enfants de 3 à 11 ans : pédagogies actives, la moitié du temps dehors, programmes de l'Éducation nationale."
+description: "Une école primaire associative à Kembs, pour les enfants de 3 à 11 ans : pédagogies actives, la moitié du temps dehors, programmes de l'Éducation nationale."
 sections:
   - type: figures
     title: Tzama en chiffres
